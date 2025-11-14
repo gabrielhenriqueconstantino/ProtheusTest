@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="ProtheusTest.Views.TestCaseDetailPage"
+    Title="Detalhes">
+
+	<ScrollView>
+		<VerticalStackLayout Padding="20" Spacing="10">
+
+			<Label Text="{Binding Titulo}" FontSize="22" FontAttributes="Bold"/>
+
+			<Label Text="Módulo:" FontAttributes="Bold"/>
+			<Label Text="{Binding Modulo}" />
+
+			<Label Text="Descrição:" FontAttributes="Bold" Margin="0,10,0,0"/>
+			<Label Text="{Binding Descricao}" />
+
+			<Label Text="Responsável:" FontAttributes="Bold" Margin="0,10,0,0"/>
+			<Label Text="{Binding Responsavel}" />
+
+			<Label Text="Status:" FontAttributes="Bold" Margin="0,10,0,0"/>
+			<Label Text="{Binding Status}" TextColor="DarkBlue" />
+
+			<Button Text="Editar" Clicked="Editar_Clicked" />
+			<Button Text="Excluir" Clicked="Excluir_Clicked" BackgroundColor="DarkRed" TextColor="White"/>
+
+		</VerticalStackLayout>
+	</ScrollView>
+
+</ContentPage>

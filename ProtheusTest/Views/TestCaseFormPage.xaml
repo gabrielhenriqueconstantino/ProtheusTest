@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProtheusTest.Views.TestCaseFormPage"
+             Title="Novo Teste">
+
+	<ScrollView Padding="20">
+
+		<VerticalStackLayout Spacing="15">
+
+			<Label Text="Título" FontAttributes="Bold"/>
+			<Entry x:Name="TituloEntry" Placeholder="Título do teste"/>
+
+			<Label Text="Módulo" FontAttributes="Bold"/>
+			<Entry x:Name="ModuloEntry" Placeholder="Ex: Financeiro, Faturamento, Compras"/>
+
+			<Label Text="Descrição" FontAttributes="Bold"/>
+			<Editor x:Name="DescricaoEditor" HeightRequest="100" Placeholder="Descreva o caso de teste"/>
+
+			<Label Text="Responsável" FontAttributes="Bold"/>
+			<Entry x:Name="ResponsavelEntry" Placeholder="Nome do responsável"/>
+
+			<Label Text="Status" FontAttributes="Bold"/>
+			<Picker x:Name="StatusPicker">
+				<Picker.Items>
+					<x:String>Pendente</x:String>
+					<x:String>Em Execução</x:String>
+					<x:String>Aprovado</x:String>
+					<x:String>Reprovado</x:String>
+				</Picker.Items>
+			</Picker>
+
+			<Button Text="Salvar"
+                    BackgroundColor="#007AFF"
+                    TextColor="White"
+                    CornerRadius="10"
+                    HeightRequest="45"
+                    Clicked="Salvar_Clicked"/>
+
+		</VerticalStackLayout>
+
+	</ScrollView>
+
+</ContentPage>
+
+
